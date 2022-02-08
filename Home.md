@@ -1,1 +1,1 @@
-Welcome to the SCHKnowledgeWiki wiki!
+Welcome to the SCH wiki!
