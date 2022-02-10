@@ -9,7 +9,7 @@
 ---
 
 ### Wiki
-### [C#](./C＃/README.md)
+### [C#](https://github.com/sch6393/SCH/wiki/CSharp)
 ### [ETC](./ETC/README.md)
 ### [git](./git/README.md)
 ### [Linux](./Linux/README.md)
